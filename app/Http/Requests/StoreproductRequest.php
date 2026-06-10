@@ -23,7 +23,7 @@ class StoreproductRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'nama' => "required|string",
+            'name' => "required|string",
             'price' => "required|integer",
             'description' => "required|string",
         ];
